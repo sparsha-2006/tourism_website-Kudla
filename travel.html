@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Stories - Explore Dakshina Kannada</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #e8f5f8;
+        }
+        .header {
+            padding: 20px;
+            text-align: center;
+            background: #257889;
+            color: white;
+        }
+        .story-form, .stories-container {
+            width: 70%;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px gray;
+        }
+        textarea {
+            width: 100%;
+            height: 120px;
+            padding: 10px;
+            font-size: 16px;
+        }
+        .story {
+            border-bottom: 1px solid #ccc;
+            padding: 15px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #257889;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Travel Stories from Kudla</h1>
+    <p>Share your beautiful experiences from Dakshina Kannada!</p>
+</div>
+
+<div class="story-form">
+    <h2>Share Your Story</h2>
+    <input type="text" id="name" placeholder="Your Name" style="width:100%; padding:8px;">
+    <br><br>
+    <textarea id="story" placeholder="Describe your travel experience..."></textarea>
+    <button class="btn">Submit Story</button>
+</div>
+
+<div class="stories-container">
+    <h2>Recent Travel Stories</h2>
+
+    <div class="story">
+        <h3>Rakshith | Someshwara Beach</h3>
+        <p>I enjoyed a peaceful sunset and amazing vibes at Someshwara Rock Beach.</p>
+    </div>
+
+    <div class="story">
+        <h3>Vaishnavi | Pilikula</h3>
+        <p>Pilikula Biological Park was so refreshing! A must-visit for nature lovers.</p>
+    </div>
+</div>
+
+</body>
+</html>

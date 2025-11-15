@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide Profile – Dakshina Kannada Tourism</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f7f8;
+    }
+
+    header {
+        background-color: rgb(37, 121, 139);
+        color: white;
+        padding: 25px;
+        font-size: 32px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 25px auto;
+    }
+
+    /* Profile Section */
+    .profile-box {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .profile-box img {
+        width: 260px;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .profile-details h2 {
+        margin-top: 0;
+        color: rgb(37, 121, 139);
+    }
+
+    .profile-details p {
+        font-size: 17px;
+    }
+
+    .expertise {
+        margin-top: 10px;
+        padding-left: 20px;
+    }
+
+    .social a {
+        font-size: 24px;
+        margin-right: 15px;
+        color: rgb(37, 121, 139);
+        text-decoration: none;
+    }
+
+    /* Posts Section */
+    .section {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        margin-top: 25px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    }
+
+    .posts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .post-card {
+        width: 250px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 0 6px rgba(0,0,0,0.1);
+        padding-bottom: 10px;
+    }
+
+    .post-card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .post-card h3 {
+        padding: 10px;
+        color: rgb(37, 121, 139);
+        font-size: 18px;
+    }
+
+    /* Contact Form */
+    .contact-guide input,
+    .contact-guide textarea {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        border: 1px solid #aaa;
+        font-size: 16px;
+        border-radius: 6px;
+    }
+
+    .contact-guide button {
+        background-color: rgb(37, 121, 139);
+        color: white;
+        padding: 12px 20px;
+        font-size: 18px;
+        border: none;
+        margin-top: 15px;
+        border-radius: 6px;
+    }
+
+    /* Reviews */
+    .review-box {
+        margin-top: 20px;
+        background: #ffffff;
+        padding: 15px;
+        border-left: 5px solid rgb(37, 121, 139);
+        border-radius: 8px;
+    }
+
+    footer {
+        background-color: rgb(37, 121, 139);
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>Guide Profile</header>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <div class="profile-box">
+        <img src="https://i.ibb.co/ZLwSrs1/guide.jpg" alt="Guide Photo">
+
+        <div class="profile-details">
+            <h2>Arjun </h2>
+            <p><b>Professional Tourist Guide – Dakshina Kannada</b></p>
+
+            <p>
+                With 12+ years of guiding experience, Arjun specializes in coastal tourism,
+                temple history, trekking routes, and cultural tours across Dakshina Kannada.
+            </p>
+
+            <h3>Expertise:</h3>
+            <ul class="expertise">
+                <li>Coastal & Beach Tours</li>
+                <li>Temple & Heritage Tourism</li>
+                <li>Trekking & Nature Trails</li>
+                <li>Cultural Events & Festivals</li>
+            </ul>
+
+            <h3>Social Media:</h3>
+            <div class="social">
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">🐦</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- POSTS -->
+    <div class="section">
+        <h2>Travel Posts & Recommendations</h2>
+        <div class="posts">
+
+            <div class="post-card">
+                <img src="https://i.ibb.co/5KWQkQW/panambur.jpg" alt="">
+                <h3>Best Time to Visit Panambur Beach</h3>
+            </div>
+
+            <div class="post-card">
+                <img src="https://i.ibb.co/jkTtZYK/yakshagana.jpg" alt="">
+                <h3>Yakshagana – Cultural Experience</h3>
+            </div>
+
+            <div class="post-card">
+                <img src="https://i.ibb.co/Sx1hW0T/kambala.jpg" alt="">
+                <h3>Kambala Race: A Must-See Festival</h3>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CONTACT GUIDE -->
+    <div class="section contact-guide">
+        <h2>Contact the Guide</h2>
+
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+
+        <button>Send Message</button>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="section">
+        <h2>Guide Reviews</h2>
+
+        <div class="review-box">
+            ⭐⭐⭐⭐⭐  
+            <p>"Arjun explained the history of Mangaluru beautifully. Amazing guide!" – Rahul</p>
+        </div>
+
+        <div class="review-box">
+            ⭐⭐⭐⭐☆
+            <p>"Great experience touring Kadri Temple with him!" – Kiran</p>
+        </div>
+
+        <div class="review-box">
+            ⭐⭐⭐⭐⭐  
+            <p>"Friendly, knowledgeable and very patient. Highly recommended!" – Sneha</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>© 2025 Dakshina Kannada Tourism | All Rights Reserved</footer>
+
+</body>
+</html>
